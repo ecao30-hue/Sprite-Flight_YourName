@@ -1,0 +1,4 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements">
+    <ui:Label name="scoreLabel" text="Score: 0" style="align-self: center; top: 90px; font-size: 20px; color: rgb(255, 255, 255); -unity-font-style: bold;" />
+    <ui:Button name="RestartButton" text="Restart" style="position: absolute; top: 50%; left: 50%; margin-left: -70px; width: 140px; height: 44px; align-self: center; font-size: 22px; color: rgb(255, 255, 255); background-color: rgb(22, 120, 177); -unity-font-style: bold; border-radius: 8px;" />
+</ui:UXML>
